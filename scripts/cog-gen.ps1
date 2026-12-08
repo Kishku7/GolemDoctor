@@ -24,7 +24,7 @@ $CellName = $cellNames[$loader]
 
 # per-loader parameters (the single place versions/gradle live for cell materialization)
 $verMap    = @{ fabric='26.3'; neoforge='26.3'; forge='1.21.11'; plugin='26.1.2' }
-$gradleMap = @{ fabric='9.4.1'; neoforge='9.2.1'; forge='9.6.0';  plugin='9.4.1' }
+$gradleMap = @{ fabric='9.8.0'; neoforge='9.2.1'; forge='9.6.0';  plugin='9.4.1' }
 # JDK MAJOR each cell's Gradle daemon runs on -- a major, never a path: Gradle finds the installed
 # JDK itself (gradle/gradle-daemon-jvm.properties). A pinned path broke every build on a JDK update (2026-09-24).
 $daemonJdkMap = @{ fabric='25'; neoforge='25'; forge='21'; plugin='25' }

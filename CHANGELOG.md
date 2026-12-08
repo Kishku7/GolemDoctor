@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.5.1] - 2026-12-08
+
+### Changed
+- Fabric 26.4 cell moved from pre-release 1 to the 26.4 release; the jar accepts the whole 26.4 line.
+
 ## [1.5.0] - 2026-11-22
 - New `/golemlog towers [minutes]`: one row per golem tower, so a farm that has stopped producing stands out.
   Spawns within 24 blocks of each other (same dimension) count as one tower. Each row gives the golem count, the

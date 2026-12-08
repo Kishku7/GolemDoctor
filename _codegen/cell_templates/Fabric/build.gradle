@@ -1,5 +1,5 @@
 plugins {
-    id '__PLUGIN__' version '1.16-SNAPSHOT'
+    id '__PLUGIN__' version '1.19.7'
 }
 
 version = "${project.mod_version}+${project.mc_line}-fabric"
